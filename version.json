@@ -3,5 +3,10 @@
   "packUrl": "https://gcore.jsdelivr.net/gh/h3513413810-web/gaokao-learning-updates@main/packs/content-2026.12.31.2.json",
   "sha256": "221b36306f6aac3ec069b0ea4b47702e11663f48f81fe1fa366c13da36284bd6",
   "minAppVersion": "1.0.0",
-  "note": "内容大扩充：每科新增第7-16阶段（共32节课/科）、题库扩到每科260-300道不重复题、单词1200+、公式61条、生物记忆卡86张。进度、错题、单词本保留。"
+  "note": "内容大扩充：192节课、题库每科260-300道、单词1200+、公式61条。进度保留。",
+  "appVersion": "1.3.1",
+  "appVersionCode": 7,
+  "apkUrl": "https://gcore.jsdelivr.net/gh/h3513413810-web/gaokao-learning-updates@main/apk/chongqing-gaokao-v1.3.1.apk",
+  "apkSha256": "7e5b0e34e4beb347eb90bc150b72444ede068be574d51dce18922fe2c854ac0e",
+  "apkNote": "APP 可以在软件里直接更新新版"
 }
