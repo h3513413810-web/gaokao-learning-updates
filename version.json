@@ -1,10 +1,7 @@
 {
-  "name": "重庆高考学习",
-  "appVersion": "1.0.2",
-  "contentVersion": "2026.12.31",
+  "contentVersion": "2026.12.31.3",
+  "packUrl": "https://gcore.jsdelivr.net/gh/h3513413810-web/gaokao-learning-updates@main/packs/content-2026.12.31.2.json",
+  "sha256": "221b36306f6aac3ec069b0ea4b47702e11663f48f81fe1fa366c13da36284bd6",
   "minAppVersion": "1.0.0",
-  "packUrl": "https://gcore.jsdelivr.net/gh/h3513413810-web/gaokao-learning-updates@main/packs/pack-2026.12.31.json",
-  "sha256": "eb7987f7d470788f13953ea78ac861e7f57f16e3bf0258a2ef63337a52f99f15",
-  "apkUrl": "",
-  "note": "内容更新清单，课程内容；contentVersion 必须大于 APP 内置的 2026.12.31 才会触发更新。"
+  "note": "内容大扩充：每科新增第7-16阶段（共32节课/科）、题库扩到每科260-300道不重复题、单词1200+、公式61条、生物记忆卡86张。进度、错题、单词本保留。"
 }
