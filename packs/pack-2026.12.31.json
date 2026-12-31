@@ -1,0 +1,14 @@
+{
+  "version": "2026.12.31",
+  "note": "首个内容包（模板）：暂无新增内容，用于验证在线更新通道。",
+  "announcement": "",
+  "extraVocab": [
+    {
+      "w": "example",
+      "phonetic": "/ɪɡˈzɑːmpl/",
+      "pos": "n.",
+      "meaning": "例子",
+      "example": "This is an example sentence."
+    }
+  ]
+}
