@@ -3,8 +3,8 @@
   "appVersion": "1.0.2",
   "contentVersion": "2026.12.31",
   "minAppVersion": "1.0.0",
-  "packUrl": "https://gcore.jsdelivr.net/gh/<GitHub用户名>/<仓库名>@main/packs/pack-2026.12.31.json",
+  "packUrl": "https://gcore.jsdelivr.net/gh/h3513413810-web/gaokao-learning-updates@main/packs/pack-2026.12.31.json",
   "sha256": "eb7987f7d470788f13953ea78ac861e7f57f16e3bf0258a2ef63337a52f99f15",
   "apkUrl": "",
-  "note": "模板：发布前把 packUrl 里的用户名/仓库名换成真实值；contentVersion 必须大于 APP 内置的 2026.12.31 才会触发更新。"
+  "note": "内容更新清单，课程内容；contentVersion 必须大于 APP 内置的 2026.12.31 才会触发更新。"
 }
